@@ -1,0 +1,31 @@
+body {
+  background: #ffffff63;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 500px;
+}
+
+.app {
+  background: #ffffff3b;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+@media (max-width: 600px) {
+  .app-shell {
+    width: 100%;
+    padding: 20px;
+  }
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
